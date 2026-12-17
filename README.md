@@ -18,7 +18,7 @@
 
 - **100% Offline & Bảo mật tuyệt đối:** Không sử dụng quyền `INTERNET`, toàn bộ dữ liệu nằm hoàn toàn trên thiết bị của bạn.
 - **Ngụy trang & Kho bí mật (Vault):** Hỗ trợ **7 biểu tượng ứng dụng thay thế** (Máy tính, Lịch, Thời tiết, Tệp tin, Sổ tay, ẩn danh không tên...), khóa riêng từng tab và từng ghi chú bằng mật khẩu mã hóa SHA-256 kết hợp vân tay/khuôn mặt.
-- **Thư viện ảnh chuyên sâu kiểu Zalo:** Chọn ảnh nhanh, lưới Masonry 2–4 cột giữ đúng tỉ lệ, nén ảnh hàng loạt, vẽ/chú thích trực tiếp lên ảnh. **Ấn giữ kính lúp** để mở bộ lọc nhanh chuyên sâu (chú thích, ngày tháng, tỉ lệ, sắp xếp) và tự động ghi nhớ trạng thái lọc.
+- **Thư viện ảnh chuyên sâu:** Chọn ảnh nhanh, lưới Masonry 2–4 cột giữ đúng tỉ lệ, nén ảnh hàng loạt, vẽ/chú thích trực tiếp lên ảnh. **Ấn giữ kính lúp** để mở bộ lọc nhanh chuyên sâu (chú thích, ngày tháng, tỉ lệ, sắp xếp) và tự động ghi nhớ trạng thái lọc.
 - **Lịch Âm thuần Việt tính trực tiếp trên máy:** Hiển thị chính xác ngày Âm lịch & Can Chi theo múi giờ Việt Nam (UTC+7) không cần kết nối mạng.
 - **Chấm công tùy biến không giới hạn:** Tự tạo mọi loại ca làm theo công thức riêng, tự loại ngày `Off` khỏi tổng công và đồng bộ thẳng ra màn hình chính.
 - **Bộ 8 Widget thích ứng đa kích thước (`1×1` đến `4×4`):**
