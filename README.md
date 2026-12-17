@@ -2,11 +2,6 @@
 
 Ứng dụng **ghi chú, lịch Âm–Dương, chấm công, quản lý chi tiêu và tiện ích cá nhân** dành cho Android — hoạt động **100% ngoại tuyến (Offline)**, dung lượng siêu nhẹ (~2.8 MB) và không yêu cầu quyền truy cập Internet.
 
-[https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white]
-[https://img.shields.io/badge/Kotlin-100%25-7F52FF?logo=kotlin&logoColor=white]
-[https://img.shields.io/badge/Network-100%25%20Offline-0F766E]
-[https://img.shields.io/badge/Release-v32.1-2563EB]
-
 ---
 
 ## Giới thiệu nhanh các tính năng
